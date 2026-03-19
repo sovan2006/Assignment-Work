@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+scipy
+
+# For advanced model (BERT)
+torch
+transformers
+
+# For API demo
+fastapi
+uvicorn
+
+# Optional (better performance)
+xgboost

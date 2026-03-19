@@ -1,0 +1,12 @@
+# Virtual environments
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# PyCache
+__pycache__/
+
+# Data backups (keep predictions.csv)
+# *.csv
